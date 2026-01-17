@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Professional Light Academy | High-End Coaching</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --cloud-grey: #F2F4F7;
+            --off-white: #FFFFFF;
+            --electric-violet: #8c25f4;
+            --text-main: #1A1A1A;
+            --text-muted: #667085;
+            --clay-shadow: 0 10px 30px -10px rgba(0,0,0,0.05), inset 0 2px 4px rgba(255,255,255,0.8), inset 0 -2px 4px rgba(0,0,0,0.02);
+        }
+        @keyframes fluid-float {
+            0%, 100% { transform: translateY(0) rotate(0); }
+            50% { transform: translateY(-10px) rotate(0.5deg); }
+        }
+        .kinetic-title {
+            letter-spacing: -0.04em;
+            font-weight: 800;
+        }
+        .clay-card {
+            background: var(--off-white);
+            border-radius: 2rem;
+            box-shadow: var(--clay-shadow);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .soft-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.7);
+        }
+        body {
+            background-color: var(--cloud-grey);
+            font-family: 'Inter', sans-serif;
+            color: var(--text-main);
+        }
+        h1, h2, h3, .font-display {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 2rem;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#8c25f4",
+                        "cloud": "#F2F4F7",
+                        "off-white": "#FFFFFF",
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="selection:bg-primary/10">
+<nav class="fixed top-0 w-full z-50 py-6">
+<div class="max-w-7xl mx-auto px-10 flex items-center justify-between h-16 soft-blur rounded-full clay-card mx-6 lg:mx-auto">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-lg">auto_awesome</span>
+</div>
+<span class="font-extrabold text-lg tracking-tighter">LIGHT ACADEMY</span>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-xs font-semibold uppercase tracking-widest text-slate-500 hover:text-primary transition-colors" href="#">Program</a>
+<a class="text-xs font-semibold uppercase tracking-widest text-slate-500 hover:text-primary transition-colors" href="#">Vision</a>
+<a class="text-xs font-semibold uppercase tracking-widest text-slate-500 hover:text-primary transition-colors" href="#">Alumni</a>
+<a class="text-xs font-semibold uppercase tracking-widest text-slate-500 hover:text-primary transition-colors" href="#">Inquiry</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-xs font-bold uppercase tracking-widest text-slate-400 hover:text-primary transition-colors px-4">
+                Login
+            </button>
+<button class="bg-primary text-white text-xs font-bold uppercase tracking-widest px-8 py-3 rounded-full hover:shadow-lg hover:shadow-primary/20 transition-all duration-300">
+                Enroll
+            </button>
+</div>
+</div>
+</nav>
+<main>
+<section class="pt-40 pb-20 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col items-center text-center max-w-5xl mx-auto space-y-12">
+<div class="px-5 py-2 rounded-full clay-card bg-white/50 inline-flex items-center gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<span class="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500">Admissions Open • Q4 2024</span>
+</div>
+<h1 class="text-[clamp(3.5rem,10vw,8.5rem)] leading-[0.85] kinetic-title tracking-[-0.06em] text-slate-900">
+                    Molding the <br/>
+<span class="text-primary font-extralight italic">Architects</span> of <br/>
+                    Intelligence.
+                </h1>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full pt-12 items-end">
+<div class="text-left hidden md:block">
+<p class="text-sm font-medium text-slate-400 uppercase tracking-widest mb-4">Focus Areas</p>
+<div class="flex flex-col gap-2">
+<span class="text-sm font-semibold">Strategic Design</span>
+<span class="text-sm font-semibold">Cognitive Architecture</span>
+<span class="text-sm font-semibold">Neural Leadership</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-8">
+<p class="text-lg text-slate-500 font-normal leading-relaxed max-w-xs">
+                            An ultra-premium coaching ecosystem for the global elite of creative leadership.
+                        </p>
+<button class="group flex items-center gap-3 bg-white px-10 py-5 rounded-full clay-card hover:scale-105 transition-all duration-500">
+<span class="font-bold uppercase text-xs tracking-widest">Begin Evolution</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</button>
+</div>
+<div class="text-right hidden md:flex flex-col items-end">
+<div class="w-24 h-24 rounded-full border border-slate-200 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary text-4xl font-extralight">cyclone</span>
+</div>
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Fluid Learning Systems</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 bg-white/30">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-10 mb-20">
+<div class="max-w-2xl">
+<h2 class="text-5xl font-extrabold tracking-tight mb-6">Curated Curriculum</h2>
+<p class="text-slate-500 text-lg leading-relaxed">Our airy, non-linear approach replaces rigid structures with fluid pathways tailored for high-stakes execution.</p>
+</div>
+<div class="flex gap-4">
+<button class="w-14 h-14 rounded-full clay-card flex items-center justify-center text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">west</span>
+</button>
+<button class="w-14 h-14 rounded-full clay-card flex items-center justify-center text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+<div class="bento-grid">
+<div class="col-span-12 lg:col-span-7 clay-card p-12 flex flex-col justify-between group h-[600px] bg-white relative overflow-hidden">
+<div class="relative z-10">
+<span class="px-4 py-1.5 rounded-full bg-primary/5 text-primary text-[10px] font-extrabold uppercase tracking-widest border border-primary/10">Module Alpha</span>
+<h3 class="text-5xl font-extrabold mt-8 mb-6 leading-tight tracking-tight">Systems <br/>Synthesis</h3>
+<p class="text-slate-500 max-w-sm text-lg leading-relaxed">Master the interplay between human cognition and algorithmic systems in high-growth environments.</p>
+</div>
+<div class="relative z-10 flex items-center gap-6">
+<button class="px-8 py-4 bg-primary text-white rounded-full font-bold text-xs uppercase tracking-widest hover:shadow-xl transition-all">Details</button>
+<div class="flex -space-x-3">
+<div class="w-10 h-10 rounded-full border-2 border-white bg-slate-100 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnrJPR5VYWVmCPNjwqJgF3hbrr3qjSKC1eqncLHBnY7I0dh2vFCz1q7O65xIvyxIXxjpyBpk0pLN-B3fQyR-lyAWvvgWBj_y-Fk1YjBHkEyjVCb5WQN72GeTBf-jlxZtzxrcoXDpa-1S9tW-ZbchaPHjQEjKTCX6VnjLG6ddCFEPIJ32YnOteHAQmex44viDRapEyeoogN-pdqoKLDw1YNvM5Mm5NBd4HaswJ8N6m9WsZBZagpnPGRnkAnZnjmpBU0W3xSENYQOm0"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-white bg-slate-100 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvAcW34weFp8UHCX2EQiChhm44iAoHKJzdAqYwnb6PBFnFgLb21s9JUFGXonQcdoXtU_ynaM4M7g5xLaKGVYOTSMQN6znFrFiAxm3ukCeprOWXGx_3XwXacf49_5ecBb-TNcFYJl1qQ66oAWOi1oBIsEydUmFpkPsEfMHHbprRmRhAmobQXNSDgvDbrXSMEwYX3qaCKgMnkLTSsRoYa_XN2Q9OTnhJPWg1YiDXcjvrjkKw-Au0jOce-SdBcXiE793VroI6_e5K68w"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-white bg-slate-50 flex items-center justify-center text-[10px] font-bold">+18</div>
+</div>
+</div>
+<div class="absolute right-0 bottom-0 w-3/4 h-3/4 opacity-10 pointer-events-none group-hover:scale-110 transition-transform duration-700 translate-x-1/4 translate-y-1/4">
+<div class="w-full h-full rounded-full border-[60px] border-primary"></div>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-5 clay-card p-10 bg-off-white flex flex-col justify-between h-[600px]">
+<div class="w-full aspect-square clay-card bg-slate-50 overflow-hidden relative mb-8">
+<img class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuNp0SS5XutUBVOK8-r80DRo7MLToFqhq9CBQ6ifEC4-5hUfTAbsrvhS-j5ZijlCntarUUB6AlWtRPMFerstyEe3hCwg93KhzEFEsdqot6_kZeEQyKS24dMs3FH6FR5XyH6NCV1oMmAXXukhurXtx0TKRHy3XPy0QtsZgDC1n52IJuzjSu1CtI-lVfGjYhg2gmvQ9SMDD8PJJrxpu783J_7xfOX2oN7m45-gnuNGKZnqu2rLe0kwloCEQEOUeE67TIg6CIgQ8-fqo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-white/80 to-transparent"></div>
+</div>
+<div>
+<h4 class="text-3xl font-bold mb-4 tracking-tight">Kinetic Leadership</h4>
+<p class="text-slate-500 text-sm leading-relaxed mb-6">Developing the adaptive intuition required for fast-paced technological shifts.</p>
+<a class="text-xs font-bold uppercase tracking-widest text-primary flex items-center gap-2 group" href="#">
+                            Explore Path <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-4 clay-card p-8 bg-off-white flex flex-col gap-6">
+<div class="w-12 h-12 rounded-2xl bg-primary/5 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">model_training</span>
+</div>
+<h5 class="text-xl font-bold">Neural Labs</h5>
+<p class="text-slate-400 text-sm leading-relaxed">Biannual retreats in silent zones for deep cognitive restructuring and architectural planning.</p>
+</div>
+<div class="col-span-12 lg:col-span-4 clay-card p-8 bg-off-white flex flex-col gap-6">
+<div class="w-12 h-12 rounded-2xl bg-primary/5 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">all_inclusive</span>
+</div>
+<h5 class="text-xl font-bold">Infinite Network</h5>
+<p class="text-slate-400 text-sm leading-relaxed">Direct access to our proprietary directory of 500+ global industry pioneers and thinkers.</p>
+</div>
+<div class="col-span-12 lg:col-span-4 clay-card p-8 bg-primary flex flex-col justify-between text-white group cursor-pointer overflow-hidden relative">
+<div class="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-10 -mt-10 blur-2xl group-hover:scale-150 transition-transform duration-700"></div>
+<h5 class="text-xl font-bold relative z-10">Request Access</h5>
+<p class="text-white/70 text-sm relative z-10">Application-only membership for the next cohort starting Nov 2024.</p>
+<div class="flex items-center justify-between mt-8 relative z-10">
+<span class="text-[10px] font-bold uppercase tracking-widest">Apply Now</span>
+<span class="material-symbols-outlined">north_east</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="grid lg:grid-cols-2 gap-24 items-center">
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-40 h-40 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="clay-card p-4 rotate-[-2deg] relative z-10 overflow-hidden">
+<img class="rounded-2xl grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo0sfU7WvLKuoMvBOQ0RHsVhzOv7CXf80Vvvpjatz-h6DglBPFUAlcZkeW6jv8tVu4PU5cb6u-tLw4j8ToYeV5cpPpXS6G6hLK5kE8fVGPjKHNHNhg6mz0OtxfjKIJpYru4Vu3gMNunicYqSyc97eu8d_YzxFLsl_h0Ac1D6A7EO_GOmbZztmxJfTrznWpKptKW_eQvB2-WXMickANn5HVXiXrjLu5CTpp4Zm9UWSX9lYrF5HvlzLnJ5-X3jQVkApRihNoG2BiYxE"/>
+</div>
+<div class="absolute -bottom-12 -right-12 w-64 clay-card p-6 rotate-[3deg] z-20 hidden md:block">
+<p class="text-xs italic text-slate-500 mb-2">"The curriculum here is less about learning tools and more about reshaping the way you perceive problem-solving itself."</p>
+<p class="text-[10px] font-bold uppercase tracking-widest">— Senior Architect</p>
+</div>
+</div>
+<div class="space-y-8">
+<span class="text-xs font-bold uppercase tracking-[0.3em] text-primary">Philosophy</span>
+<h2 class="text-6xl font-extrabold tracking-tighter leading-tight">Lightness is <br/>the Ultimate <br/>Complexity.</h2>
+<p class="text-xl text-slate-500 leading-relaxed font-light">
+                        We believe that the future belongs to those who can synthesize vast amounts of information into elegant, simple, and executable strategies. Our training mirrors this philosophy through minimal aesthetics and maximal impact.
+                    </p>
+<div class="flex flex-col gap-6 pt-4">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<div>
+<p class="font-bold text-lg">Minimal Friction</p>
+<p class="text-slate-400 text-sm">Every module is stripped of fluff, focusing purely on high-leverage mental models.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<div>
+<p class="font-bold text-lg">Deep Immersion</p>
+<p class="text-slate-400 text-sm">One-on-one sessions that dive into the core of your professional psyche.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 px-6">
+<div class="max-w-7xl mx-auto clay-card p-20 relative overflow-hidden text-center bg-white">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+<div class="relative z-10 max-w-2xl mx-auto space-y-10">
+<h2 class="text-5xl font-extrabold tracking-tight">Stay within the <span class="text-primary italic font-light">Loop.</span></h2>
+<p class="text-slate-500">Bi-weekly letters on cognitive strategy, aesthetic systems, and elite cohort openings. Pure signal, zero noise.</p>
+<form class="flex flex-col sm:flex-row gap-3">
+<input class="flex-1 bg-cloud border-0 rounded-full px-8 py-5 text-sm focus:ring-2 focus:ring-primary/20 transition-all outline-none" placeholder="Enter your business email" type="email"/>
+<button class="bg-primary text-white px-10 py-5 rounded-full font-bold text-xs uppercase tracking-widest hover:shadow-xl hover:scale-105 transition-all">
+                        Subscribe
+                    </button>
+</form>
+<p class="text-[10px] text-slate-400 font-medium uppercase tracking-[0.2em]">Join 1,200+ industry leaders</p>
+</div>
+</div>
+</section>
+<footer class="py-20 px-10 border-t border-slate-200/50">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+<div class="col-span-1 md:col-span-1 space-y-6">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-[12px]">auto_awesome</span>
+</div>
+<span class="font-extrabold text-sm tracking-tighter">LIGHT ACADEMY</span>
+</div>
+<p class="text-xs text-slate-400 leading-relaxed">Engineered for the high-end creative professional. A sanctuary for radical intellectual growth.</p>
+</div>
+<div>
+<h6 class="text-[10px] font-bold uppercase tracking-widest text-slate-900 mb-6">Programs</h6>
+<ul class="space-y-4 text-xs font-semibold text-slate-500">
+<li><a class="hover:text-primary" href="#">Systems Design</a></li>
+<li><a class="hover:text-primary" href="#">AI Cognition</a></li>
+<li><a class="hover:text-primary" href="#">Executive Path</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-[10px] font-bold uppercase tracking-widest text-slate-900 mb-6">Academy</h6>
+<ul class="space-y-4 text-xs font-semibold text-slate-500">
+<li><a class="hover:text-primary" href="#">Our Vision</a></li>
+<li><a class="hover:text-primary" href="#">The Labs</a></li>
+<li><a class="hover:text-primary" href="#">Curriculum</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-[10px] font-bold uppercase tracking-widest text-slate-900 mb-6">Connect</h6>
+<ul class="space-y-4 text-xs font-semibold text-slate-500">
+<li><a class="hover:text-primary" href="#">Twitter</a></li>
+<li><a class="hover:text-primary" href="#">LinkedIn</a></li>
+<li><a class="hover:text-primary" href="#">Contact</a></li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-slate-100 gap-6">
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">© 2024 Light Academy. All rights reserved.</p>
+<div class="flex gap-8 items-center text-[10px] font-bold text-slate-400 uppercase tracking-widest">
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</main>
+
+</body></html>
